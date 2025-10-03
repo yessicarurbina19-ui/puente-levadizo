@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proyecto: Puente Levadizo</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #002F6C, #FFFFFF, #FFD700);
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #002F6C;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2em;
+    }
+    .container {
+      max-width: 900px;
+      margin: 20px auto;
+      padding: 20px;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+    .step {
+      display: none;
+      animation: fadeIn 0.6s ease-in-out;
+    }
+    .step.active {
+      display: block;
+    }
+    .buttons {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 20px;
+    }
+    .buttons button {
+      background-color: #FFD700;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    .buttons button:hover {
+      background-color: #002F6C;
+      color: white;
+    }
+    .progress {
+      height: 10px;
+      background: #eee;
+      border-radius: 5px;
+      margin-top: 20px;
+      overflow: hidden;
+    }
+    .progress-bar {
+      height: 100%;
+      background: #002F6C;
+      width: 0;
+      transition: width 0.4s ease;
+    }
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #002F6C;
+      color: white;
+      margin-top: 30px;
+    }
+
+    /* Estilo galería */
+    .gallery {
+      margin-top: 30px;
+    }
+    .gallery h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #002F6C;
+    }
+    .gallery-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+      transition: transform 0.3s;
+    }
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Proyecto: Puente Levadizo</h1>
+  </header>
+
+  <div class="container">
+    <div class="step active" id="step1">
+      <h2>Definición</h2>
+      <p>
+        Un <strong>puente levadizo</strong> es una estructura móvil diseñada para elevarse o bascular con el fin de permitir el paso de embarcaciones o reforzar la seguridad de un espacio amurallado. 
+        Existen varios tipos: de hoja simple, de doble hoja, basculante con contrapesos, giratorio y flotante.  
+        Su diseño combina ingeniería mecánica, arquitectura y física aplicada.
+      </p>
+    </div>
+
+    <div class="step" id="step2">
+      <h2>Historia</h2>
+      <p>
+        Los puentes levadizos se originaron en la Edad Media, siendo elementos clave en castillos y fortalezas para controlar accesos. 
+        Durante el Renacimiento se perfeccionaron, incluyendo sistemas de poleas y contrapesos más sofisticados.  
+        En la Revolución Industrial, pasaron a usarse en puertos y canales, impulsados por el crecimiento del comercio marítimo.  
+        Hoy en día, se emplean tanto en entornos urbanos modernos como en proyectos de restauración histórica y turismo cultural.
+      </p>
+    </div>
+
+    <div class="step" id="step3">
+      <h2>Materiales y Componentes</h2>
+      <p>
+        En este proyecto el puente levadizo se construyó principalmente en <strong>madera</strong>, por su facilidad de manipulación y estética natural.  
+        Los principales componentes electrónicos utilizados son:  
+        </p>
+        <ul>
+          <li><strong>Micromotores DC y servomotores:</strong> encargados de generar el movimiento de elevación.</li>
+          <li><strong>Sensores de límite:</strong> aseguran que el puente no sobrepase su rango de movimiento.</li>
+          <li><strong>Batería USB recargable:</strong> fuente de alimentación portátil y segura.</li>
+        </ul>
+        <p>
+        Estos elementos permiten un control dinámico, eficiente y replican a pequeña escala los mecanismos de los puentes reales.
+        </p>
+    </div>
+
+    <div class="step" id="step4">
+      <h2>Arquitectura</h2>
+      <p>
+        Desde el punto de vista arquitectónico, el puente levadizo aplica principios de:  
+      </p>
+      <ul>
+        <li><strong>Distribución de cargas:</strong> equilibrio entre el peso del tablero y los contrapesos.</li>
+        <li><strong>Cargas dinámicas:</strong> resistencia a movimientos repetitivos de apertura y cierre.</li>
+        <li><strong>Seguridad estructural:</strong> mecanismos de bloqueo que evitan desplomes accidentales.</li>
+        <li><strong>Sostenibilidad:</strong> uso de madera como recurso renovable en proyectos educativos.</li>
+      </ul>
+      <p>
+        Estos principios reflejan cómo la arquitectura y la ingeniería convergen para crear una estructura funcional y segura.
+      </p>
+    </div>
+
+    <div class="step" id="step5">
+      <h2>Función Actual</h2>
+      <p>
+        En la actualidad, los puentes levadizos cumplen funciones en:  
+      </p>
+      <ul>
+        <li><strong>Transporte:</strong> permiten la navegación en ríos y canales en ciudades modernas.</li>
+        <li><strong>Turismo:</strong> se han convertido en atractivos arquitectónicos y culturales.</li>
+        <li><strong>Educación STEM:</strong> son proyectos de referencia para aplicar conocimientos de mecánica, electrónica y diseño.</li>
+        <li><strong>Arquitectura urbana:</strong> integran estética y funcionalidad en entornos contemporáneos.</li>
+      </ul>
+    </div>
+
+    <!-- Sección de Galería -->
+    <div class="gallery">
+      <h2>Galería de Puentes Levadizos</h2>
+      <div class="gallery-container">
+        <!-- Imágenes locales -->
+
+        <!-- Imágenes agregadas desde URLs -->
+        <img src="https://th.bing.com/th/id/R.9e400e7c820a00522b7ff3f96c1a3422?rik=pcFlGrFfBG4agw&pid=ImgRaw&r=0">
+        <img src="https://arquitecturapura.com/wp-content/uploads/2019/02/Puente-levadizo-basculante-1024x683.jpg" alt="Puente levadizo basculante">
+        <img src="https://cdn.civitatis.com/rusia/san-petersburgo/galeria/puente-levadizo-san-petersburgo.jpg" alt="Puente levadizo en San Petersburgo">
+      </div>
+    </div>
+
+    <div class="buttons">
+      <button id="prevBtn">Anterior</button>
+      <button id="nextBtn">Siguiente</button>
+    </div>
+
+    <div class="progress">
+      <div class="progress-bar" id="progressBar"></div>
+    </div>
+  </div>
+
+  <footer>
+    Proyecto: Puente Levadizo
+  </footer>
+
+  <script>
+    const steps = document.querySelectorAll('.step');
+    const prevBtn = document.getElementById('prevBtn');
+    const nextBtn = document.getElementById('nextBtn');
+    const progressBar = document.getElementById('progressBar');
+    let currentStep = 0;
+
+    function updateStep() {
+      steps.forEach((step, index) => {
+        step.classList.toggle('active', index === currentStep);
+      });
+      progressBar.style.width = ((currentStep + 1) / steps.length) * 100 + '%';
+      prevBtn.style.display = currentStep === 0 ? 'none' : 'inline-block';
+      nextBtn.textContent = currentStep === steps.length - 1 ? 'Finalizar' : 'Siguiente';
+    }
+
+    nextBtn.addEventListener('click', () => {
+      if (currentStep < steps.length - 1) {
+        currentStep++;
+        updateStep();
+      }
+    });
+
+    prevBtn.addEventListener('click', () => {
+      if (currentStep > 0) {
+        currentStep--;
+        updateStep();
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight' && currentStep < steps.length - 1) {
+        currentStep++;
+        updateStep();
+      } else if (e.key === 'ArrowLeft' && currentStep > 0) {
+        currentStep--;
+        updateStep();
+      }
+    });
+
+    updateStep();
+  </script>
+</body>
+</html>
